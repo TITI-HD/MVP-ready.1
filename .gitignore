@@ -1,0 +1,27 @@
+# Variables d'environnement — NE JAMAIS COMMITER
+.env
+.env.local
+.env.production
+
+# Dépendances
+node_modules/
+api/node_modules/
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes locaux
+data/
+
+# Coverage
+coverage/
+.nyc_output/
